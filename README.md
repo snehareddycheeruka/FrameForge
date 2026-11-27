@@ -4,7 +4,7 @@
 
 The system uses Google's **FILM (Frame Interpolation for Large Motion)** model to estimate motion between consecutive frames and generate additional frames. Users can upload two images, select an interpolation level, and generate a video containing the original and interpolated frames.
 
-## ✨ Features
+## Features
 
 - **Image Upload:** Upload two images as the starting and ending frames.
 - **AI-Powered Interpolation:** Uses Google's FILM model to generate intermediate frames.
@@ -14,7 +14,7 @@ The system uses Google's **FILM (Frame Interpolation for Large Motion)** model t
 - **Job Management:** Stores user and interpolation job information in MongoDB.
 - **Download Output:** Download the generated interpolated video.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -28,7 +28,7 @@ The system uses Google's **FILM (Frame Interpolation for Large Motion)** model t
 | Tunneling | ngrok |
 | Deployment | Vercel |
 
-## 🏗️ System Architecture
+## System Architecture
 
 FrameForge follows a client-server architecture with a separate AI processing service.
 
@@ -47,7 +47,7 @@ FrameForge follows a client-server architecture with a separate AI processing se
 5. The generated frames are assembled into a video.
 6. The resulting video is returned to the application.
 
-## 🎞️ Interpolation Levels
+## Interpolation Levels
 
 FrameForge provides multiple interpolation levels:
 
@@ -64,7 +64,7 @@ FrameForge provides multiple interpolation levels:
 
 Higher interpolation levels generate more intermediate frames and require additional processing time and computational resources.
 
-## 📁 Project Structure
+## Project Structure
 
 The project contains separate frontend, backend, and AI processing components.
 
@@ -92,7 +92,7 @@ FrameForge/
 
 *The folder structure above is illustrative. Update it to match the actual repository before publishing.*
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### Prerequisites
 
@@ -157,7 +157,7 @@ The AI processing service runs separately using Python, Flask, TensorFlow, and t
 
 **Important:** The Google Colab runtime and ngrok tunnel must remain active while using the AI interpolation functionality.
 
-## 🚀 Deployment
+## Deployment
 
 The frontend can be deployed using Vercel.
 
@@ -165,7 +165,7 @@ The backend, database, and AI processing service require their own accessible ho
 
 The current development setup uses MongoDB locally and Google Colab for AI processing.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Improve interpolation quality for large object movements.
 - Reduce ghosting and visual artifacts in generated frames.
@@ -174,7 +174,7 @@ The current development setup uses MongoDB locally and Google Colab for AI proce
 - Support direct video-to-video frame interpolation.
 - Improve scalability and overall processing performance.
 
-## 👩‍💻 Project Information
+## Project Information
 
 **Project Name:** FrameForge – AI Video Frame Interpolation System
 
@@ -182,6 +182,6 @@ The current development setup uses MongoDB locally and Google Colab for AI proce
 
 **Core Model:** Google FILM (Frame Interpolation for Large Motion)
 
-## 📄 License
+## License
 
 This project is developed for educational and academic purposes. Add an appropriate open-source license before allowing others to reuse or distribute the code.
